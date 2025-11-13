@@ -1,1 +1,1 @@
-# QuoteOfTheDay-python
+# QuoteOfTheDay-pythonQUOTE OF THE DAY
